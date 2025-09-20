@@ -1,0 +1,63 @@
+/* styles.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f7fb;
+}
+
+/* header */
+header {
+  background: #0fc053;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* nav */
+nav {
+  background: #045f0f;
+  padding: 10px;
+  text-align: center;
+}
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+nav a:hover {
+  background: rgba(2, 110, 78, 0.1);
+}
+
+/* two-column layout using floats (Task 1 requirement) */
+.container {
+  padding: 20px;
+  overflow: auto; /* очищаем float-ы */
+}
+.sidebar {
+  float: left;
+  width: 25%;
+  background: #fff;
+  padding: 15px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.08);
+  box-sizing: border-box;
+}
+.content {
+  float: right;
+  width: 70%;
+  background: #fff;
+  padding: 15px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.08);
+  box-sizing: border-box;
+}
+
+footer {
+  clear: both;
+  text-align: center;
+  padding: 12px;
+  background: #047d65;
+}
+
+
